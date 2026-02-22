@@ -27,7 +27,7 @@ function App() {
 
       <TeamSection isVisible={hasRevealed} />
 
-      <AudioController isPlaying={hasRevealed} />
+      <AudioController hasRevealed={hasRevealed} />
     </div>
   );
 }
