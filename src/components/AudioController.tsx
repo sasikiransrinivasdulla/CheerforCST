@@ -30,7 +30,7 @@ export const AudioController: React.FC<AudioControllerProps> = ({ hasRevealed })
 
     useEffect(() => {
         if (audioRef.current) {
-            const targetSrc = hasRevealed ? "/bgmforsite.mp3" : "/bgmsite1.mp3";
+            const targetSrc = hasRevealed ? "/audio/bgmforsite.mp3" : "/audio/bgmsite1.mp3";
 
             // Update source if changed
             if (!audioRef.current.src.endsWith(targetSrc)) {

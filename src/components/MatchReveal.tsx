@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Calendar, ExternalLink, MapPin, Trophy } from 'lucide-react';
+import { CountdownTimer } from './CountdownTimer';
 
 interface MatchRevealProps {
     isVisible: boolean;
@@ -32,6 +33,7 @@ export const MatchReveal: React.FC<MatchRevealProps> = ({ isVisible }) => {
                         Get Ready for the Roar
                     </motion.h2>
                     <h3 className="text-4xl md:text-5xl font-black text-white">Upcoming Match</h3>
+                    <CountdownTimer />
                 </div>
 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-10">
