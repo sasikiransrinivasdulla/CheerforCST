@@ -71,7 +71,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onReveal, hasRevealed 
                         {/* Ripple/Glow effect on button */}
                         <span className="absolute inset-0 w-full h-full bg-gradient-to-r from-transparent via-white/20 to-transparent -translate-x-full group-hover:animate-[shimmer_1.5s_infinite]"></span>
                         <span className="relative flex items-center gap-3">
-                            Let’s Cheer for Our CST <span className="text-2xl">🏏🔥</span>
+                            Let’s Cheer for Our CST!
                         </span>
                     </motion.button>
                 )}
