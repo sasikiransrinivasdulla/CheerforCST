@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cst-dark: #0f172a;
+  --color-cst-primary: #3b82f6; 
+  --color-cst-accent: #60a5fa;
+}
+
+:root {
+  background-color: var(--color-cst-dark);
+  color: white;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+/* Custom hide scrollbar class */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
